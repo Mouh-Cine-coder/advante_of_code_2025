@@ -12,3 +12,4 @@ __pycache__/
 # IDE-specific files (e.g., VS Code settings)
 .vscode/
 
+draft/
